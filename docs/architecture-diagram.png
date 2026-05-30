@@ -1,0 +1,18 @@
+Internet
+   │
+   ▼
+Application Load Balancer
+   │
+   ▼
+ECS Service
+   │
+   ▼
+ECS Tasks (Fargate)
+   │
+   ▼
+ECR
+
+GitHub Actions
+   │
+   ▼
+ECR
